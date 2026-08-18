@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouTube Shorts Blocker</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header class="hero">
+        <div class="mark" aria-hidden="true">
+          <span></span>
+        </div>
+        <div>
+          <p class="eyebrow">FOCUS MODE</p>
+          <h1>Shorts Blocker</h1>
+        </div>
+        <span id="status" class="status">有効</span>
+      </header>
+
+      <section class="settings" aria-label="Shorts Blockerの設定">
+        <label class="setting setting-primary">
+          <span class="setting-copy">
+            <strong>Shortsをブロック</strong>
+            <small>すべての機能をまとめて切り替え</small>
+          </span>
+          <input type="checkbox" data-setting="enabled" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+
+        <div class="divider"></div>
+
+        <label class="setting child-setting">
+          <span class="setting-copy">
+            <strong>Shortsへの移動を防ぐ</strong>
+            <small>開こうとするとYouTubeトップへ戻ります</small>
+          </span>
+          <input type="checkbox" data-setting="redirectShorts" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+
+        <label class="setting child-setting">
+          <span class="setting-copy">
+            <strong>Shortsの表示を隠す</strong>
+            <small>ホーム・サイドバー・再生画面に対応</small>
+          </span>
+          <input type="checkbox" data-setting="hideShortsSurfaces" />
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+      </section>
+
+      <p class="privacy">閲覧データは外部へ送信しません。</p>
+    </main>
+
+    <script src="../src/rules.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
